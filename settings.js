@@ -7,21 +7,28 @@ button.onclick = () => chrome.runtime.openOptionsPage();
 
 const switches = document.querySelectorAll('input');
 const message = document.querySelector('[role="alert"]');
+
+// Existing location settings store whether to show Shorts. The switches mean hide.
+function updateSwitch(input, savedValue) {
+  input.checked = input.id === 'redirect' ? savedValue === true : !savedValue;
+}
+
 chrome.storage.onChanged.addListener((changes, area) => {
   if (area !== 'local') return;
   for (const input of switches) {
-    if (changes[input.id]) input.checked = !!changes[input.id].newValue;
+    if (changes[input.id]) updateSwitch(input, changes[input.id].newValue);
   }
 });
 
 async function initialize() {
   const settings = await chrome.storage.local.get();
   for (const input of switches) {
-    input.checked = !!settings[input.id];
+    updateSwitch(input, settings[input.id]);
     input.onchange = async () => {
       message.textContent = '';
+      const value = input.id === 'redirect' ? input.checked : !input.checked;
       try {
-        await chrome.storage.local.set({ [input.id]: input.checked });
+        await chrome.storage.local.set({ [input.id]: value });
       } catch {
         input.checked = !input.checked;
         message.textContent = '設定を保存できませんでした。';
