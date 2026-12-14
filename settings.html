@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>ショートの表示</title>
+<link rel="stylesheet" href="settings.css">
+<script defer src="settings.js"></script>
+<main>
+  <header>
+    <h1>ショートの表示</h1>
+    <button>別タブで開く</button>
+  </header>
+  <section>
+    <label>ホームのおすすめ<input type="checkbox" role="switch" id="home"></label>
+    <label>検索結果<input type="checkbox" role="switch" id="search"></label>
+    <label>関連動画<input type="checkbox" role="switch" id="related"></label>
+    <label>サイドバー<input type="checkbox" role="switch" id="sidebar"></label>
+    <label>その他の一覧<input type="checkbox" role="switch" id="other"></label>
+  </section>
+  <label>URLから直接開く<input type="checkbox" role="switch" id="direct"></label>
+  <div role="alert"></div>
+</main>
+</html>

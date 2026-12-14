@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Shorts Control for YouTube",
+  "version": "1.0.0",
+  "description": "YouTube のショートを非表示にし、見たい場所だけ表示できます。",
+  "permissions": ["storage"],
+  "action": { "default_popup": "settings.html" },
+  "options_page": "settings.html?full",
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://youtube.com/*"],
+    "run_at": "document_start",
+    "css": ["filter.css"],
+    "js": ["filter.js"]
+  }]
+}
