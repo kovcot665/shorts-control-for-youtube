@@ -16,7 +16,13 @@
     <label>サイドバー<input type="checkbox" role="switch" id="sidebar"></label>
     <label>その他の一覧<input type="checkbox" role="switch" id="other"></label>
   </section>
-  <label>URLから直接開く<input type="checkbox" role="switch" id="direct"></label>
+  <section>
+    <label>
+      自動リダイレクト
+      <input type="checkbox" role="switch" id="redirect" aria-describedby="redirect-help">
+    </label>
+    <p id="redirect-help">ショートのURLを直接開いたとき、YouTubeのホームに戻ります。</p>
+  </section>
   <div role="alert"></div>
 </main>
 </html>
