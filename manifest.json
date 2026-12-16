@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Shorts Control for YouTube",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "YouTube の一覧やサイドバーでショートを非表示にできる非公式の拡張機能です。",
   "permissions": ["storage"],
   "action": { "default_popup": "settings.html" },

@@ -11,6 +11,19 @@
     [href^="https://www.youtube.com/shorts/"], [href^="https://youtube.com/shorts/"],
     [title="ショート"], [title="Shorts"]
   )),
+  /* Collapse the entire search shelf, including its heading and "Show more".
+     Leave mixed grids and unfamiliar card types intact. */
+  :scope:not([data-sc-list]) ytd-search grid-shelf-view-model:has(
+    .ytGridShelfViewModelGridShelfItem > :is(
+      ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, yt-shorts-lockup-view-model
+    )
+  ):not(:has(
+    .ytGridShelfViewModelGridShelfItem > :not(
+      ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, yt-shorts-lockup-view-model
+    ),
+    a[href]:not([href^="/shorts/"], [href^="https://www.youtube.com/shorts/"], [href^="https://youtube.com/shorts/"]),
+    video, iframe
+  )),
   :scope:not([data-sc-list]) :is(
     ytd-reel-shelf-renderer, ytd-reel-item-renderer, ytd-rich-shelf-renderer[is-shorts],
     ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, yt-shorts-lockup-view-model
