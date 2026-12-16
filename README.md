@@ -2,7 +2,7 @@
 
 PC版Chromeで、YouTubeのショートを表示する場所を選べる拡張機能です。ホームでは非表示にし、検索結果では表示するといった使い分けができます。
 
-**Ver.1.1.2** ｜ [最新版のZIPをダウンロード](https://github.com/kovcot665/Youtube-shorts-control/archive/refs/heads/main.zip) ｜ [MIT License](LICENSE)
+**Ver.1.1.2** ｜ [最新版のZIPをダウンロード](https://github.com/kovcot665/shorts-control-for-youtube/archive/refs/heads/main.zip) ｜ [MIT License](LICENSE)
 
 YouTubeおよびGoogleとは提携していない非公式のオープンソースプロジェクトです。
 
@@ -55,7 +55,7 @@ Chromeは展開先のファイルを直接読み込むため、使用中はフ�
 
 リンク先とページ構造からショートを判定します。通常動画と同じ `/watch` 形式でショートの印がない動画は対象外です。YouTube側の表示変更によっては、一部のショートが残ることがあります。
 
-[Issues](https://github.com/kovcot665/Youtube-shorts-control/issues) で不具合を報告する際は、Chromeと拡張機能のバージョン、該当する画面、設定、再現手順をお知らせください。公開されるため、アカウント情報などの個人情報は除いてください。
+[Issues](https://github.com/kovcot665/shorts-control-for-youtube/issues) で不具合を報告する際は、Chromeと拡張機能のバージョン、該当する画面、設定、再現手順をお知らせください。公開されるため、アカウント情報などの個人情報は除いてください。
 
 ## ライセンス
 

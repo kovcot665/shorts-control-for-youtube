@@ -16,4 +16,4 @@
 
 ## 連絡先
 
-[GitHub Issues](https://github.com/kovcot665/Youtube-shorts-control/issues) でお問い合わせください。公開されるため個人情報は記載しないでください。
+[GitHub Issues](https://github.com/kovcot665/shorts-control-for-youtube/issues) でお問い合わせください。公開されるため個人情報は記載しないでください。
